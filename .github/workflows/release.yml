@@ -14,4 +14,4 @@ jobs:
     if: github.repository_owner == 'harryzcy'
     permissions:
       contents: write
-    uses: harryzcy/github-actions/.github/workflows/release.yml@f9b86aec2800aded7063cd8c7249a01c1ca71537 # main
+    uses: harryzcy/github-actions/.github/workflows/release.yml@2ae43e8d3c81b18287d9eb0f6221478fe053698a # main

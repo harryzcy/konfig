@@ -2,14 +2,6 @@ import { cloudflareTest } from '@cloudflare/vitest-plugin'
 import { defineConfig } from 'vitest/config'
 
 export default defineConfig({
-  plugins: [
-    cloudflareTest({
-      wrangler: { configPath: './wrangler.jsonc' },
-      miniflare: {
-        kvNamespaces: ['CONFIG_KV']
-      }
-    })
-  ],
   test: {
     globals: true,
     coverage: {
@@ -37,6 +29,14 @@ export default defineConfig({
       {
         // Cloudflare Pages Functions code
         extends: true,
+        plugins: [
+          cloudflareTest({
+            wrangler: { configPath: './wrangler.jsonc' },
+            miniflare: {
+              kvNamespaces: ['CONFIG_KV']
+            }
+          })
+        ],
         test: {
           include: ['tests/*.test.ts', 'tests/**/*.test.ts']
         }

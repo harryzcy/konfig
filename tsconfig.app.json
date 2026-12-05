@@ -20,7 +20,7 @@
     "types": [
       "vite/client",
       "@cloudflare/workers-types/experimental",
-      "@cloudflare/vitest-pool-workers"
+      "@cloudflare/vitest-plugin"
     ],
     "jsxImportSource": "react",
 

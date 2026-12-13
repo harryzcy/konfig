@@ -1,3 +1,4 @@
+import styleUrl from '@/style.css?url'
 import { reactRenderer } from '@hono/react-renderer'
 
 export const renderer = reactRenderer(({ children }) => {
@@ -11,7 +12,7 @@ export const renderer = reactRenderer(({ children }) => {
           name="description"
           content="Centralized configuration infrastructure"
         />
-        <link href="/src/style.css" rel="stylesheet" />
+        <link href={styleUrl} rel="stylesheet" />
       </head>
       <body>{children}</body>
     </html>

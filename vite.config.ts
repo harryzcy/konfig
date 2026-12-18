@@ -17,7 +17,7 @@ export default defineConfig({
     }),
     react(),
     tailwindcss(),
-    cloudflare(),
+    cloudflare({ viteEnvironment: { name: 'konfig' } }),
     devServer({
       adapter,
       entry: 'src/index.tsx'

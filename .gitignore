@@ -1,4 +1,5 @@
 ### Cloudflare
+.cloudflare
 .wrangler
 worker-configuration.d.ts
 

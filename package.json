@@ -37,7 +37,7 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "1.72.2",
+    "@cloudflare/vite-plugin": "2.0.3",
     "@cloudflare/vitest-plugin": "1.11.3",
     "@cloudflare/workers-types": "5.20261210.1",
     "@eslint/js": "9.39.5",
@@ -52,6 +52,7 @@
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.1",
     "@vitest/coverage-istanbul": "5.1.2",
+    "cf": "1.1.0",
     "eslint": "9.39.5",
     "eslint-plugin-react": "7.37.5",
     "jsdom": "31.3.0",

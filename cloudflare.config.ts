@@ -3,7 +3,7 @@ import { bindings, defineConfig } from 'cf/config'
 export default defineConfig({
   worker: {
     name: 'konfig',
-    compatibilityDate: '2025-08-03',
+    compatibilityDate: '2026-12-08',
     entrypoint: './src/index.tsx',
     env: {
       ASSETS: bindings.assets()

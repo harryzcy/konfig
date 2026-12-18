@@ -31,7 +31,7 @@ export default defineConfig({
         extends: true,
         plugins: [
           cloudflareTest({
-            wrangler: { configPath: './wrangler.jsonc' },
+            config: true,
             miniflare: {
               kvNamespaces: ['CONFIG_KV']
             }

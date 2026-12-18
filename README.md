@@ -19,7 +19,7 @@ npm install
 1. Deploy to Cloudflare
 
 ```shell
-wrangler deploy --env production
+npm run deploy
 ```
 
 ## Contributing

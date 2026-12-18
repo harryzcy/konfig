@@ -36,5 +36,5 @@
       "@/*": ["./src/*"]
     }
   },
-  "include": ["src", "worker-configuration.d.ts"]
+  "include": ["src"]
 }
